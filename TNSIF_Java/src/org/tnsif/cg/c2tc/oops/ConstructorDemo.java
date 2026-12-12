@@ -21,15 +21,21 @@ class PUBGPlayer
 		System.out.println("playerName:" +playerName);
 		System.out.println("playerType:" +playerType);
 		System.out.println("health:" +health);
-		System.out.println("-------");
+		
+		
 	}
 }
 public class ConstructorDemo {
 public static void main(String[]args) {
 	PUBGPlayer pg1=new PUBGPlayer(12,"Hema","Army",100);
+	PUBGPlayer pg2=new PUBGPlayer(10,"Rekha","Soldier",200);
 	System.out.println("Registered Player");
 	
 	pg1.displayPlayer();
+	System.out.println("-------------------------------");
+	System.out.println("Guest player");
+	pg2.displayPlayer();
 	
 }
+
 }
